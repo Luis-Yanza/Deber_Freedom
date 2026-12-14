@@ -1,0 +1,1250 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAQHA | Comercio Justo y Patrimonio Artesanal del Azuay</title>
+    <meta name="description" content="Red de Comercio Justo en los 7 cantones del Azuay, Ecuador. Conectamos a maestras tejedoras, toquilleras, ceramistas, orfebres y familias agroecológicas con mercados conscientes.">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        paqha: {
+                            terracotta: '#B85038',
+                            terracottaDark: '#943D29',
+                            indigo: '#1D2D44',
+                            indigoDeep: '#131E2E',
+                            cream: '#F9F6F0',
+                            sand: '#F1E9DC',
+                            gold: '#D4A359',
+                            emerald: '#3A5A40',
+                            charcoal: '#1E1C1A',
+                            stone: '#57534E'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Textura editorial andina sutil */
+        .andean-pattern {
+            background-color: #F9F6F0;
+            background-image: radial-gradient(#B85038 0.65px, transparent 0.65px), radial-gradient(#D4A359 0.65px, #F9F6F0 0.65px);
+            background-size: 28px 28px;
+            background-position: 0 0, 14px 14px;
+        }
+        /* Guarda textil andina */
+        .andean-border-top {
+            background: repeating-linear-gradient(
+                90deg,
+                #B85038 0px,
+                #B85038 18px,
+                #D4A359 18px,
+                #D4A359 36px,
+                #3A5A40 36px,
+                #3A5A40 54px,
+                #1D2D44 54px,
+                #1D2D44 72px
+            );
+        }
+        .card-hover {
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 22px 38px -12px rgba(29, 45, 68, 0.16);
+        }
+        .img-zoom {
+            transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .group:hover .img-zoom {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-paqha-cream text-paqha-charcoal font-sans antialiased selection:bg-paqha-terracotta selection:text-white">
+    <!-- Guarda Textil Superior -->
+    <div class="h-1.5 w-full andean-border-top"></div>
+
+    <!-- Barra de Navegación Sticky -->
+    <header class="sticky top-0 z-40 bg-paqha-cream/95 backdrop-blur-md border-b border-stone-200/80 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Identidad Visual PAQHA (Chakana Andina) -->
+                <a href="#" class="flex items-center gap-3.5 group">
+                    <div class="w-11 h-11 rounded-xl bg-paqha-terracotta flex items-center justify-center text-white shadow-md group-hover:bg-paqha-terracottaDark transition-colors">
+                        <svg class="w-7 h-7" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M15 3H21V9H27V15H33V21H27V27H21V33H15V27H9V21H3V15H9V9H15V3Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+                            <circle cx="18" cy="18" r="3.5" fill="#D4A359"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="font-serif text-2xl font-bold tracking-wider text-paqha-indigo block leading-none">PAQHA</span>
+                        <span class="text-[11px] uppercase tracking-[0.2em] text-paqha-terracotta font-semibold block mt-1">Comercio Justo · Azuay</span>
+                    </div>
+                </a>
+
+                <!-- Navegación Escritorio -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-stone-700">
+                    <a href="#modelo" class="hover:text-paqha-terracotta transition-colors">6 Pilares WFTO</a>
+                    <a href="#galeria-origen" class="hover:text-paqha-terracotta transition-colors">Crónica Visual</a>
+                    <a href="#catalogo" class="hover:text-paqha-terracotta transition-colors">Catálogo & Trazabilidad</a>
+                    <a href="#ruta-azuay" class="hover:text-paqha-terracotta transition-colors">7 Cantones</a>
+                </nav>
+
+                <!-- Botón CTA Header -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <a href="#catalogo" class="px-4 py-2 text-sm font-semibold text-paqha-indigo hover:text-paqha-terracotta transition-colors">
+                        Auditoría Abierta
+                    </a>
+                    <a href="#contacto" class="px-5 py-2.5 rounded-full bg-paqha-terracotta hover:bg-paqha-terracottaDark text-white text-sm font-semibold shadow-sm hover:shadow transition-all flex items-center gap-2">
+                        <span>Alianzas B2B</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Botón Menú Móvil -->
+                <button id="mobile-menu-btn" aria-label="Abrir menú" class="lg:hidden p-2.5 rounded-xl text-paqha-indigo hover:bg-stone-200/60 transition">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menú Móvil -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-paqha-cream border-b border-stone-200 px-4 pt-2 pb-6 space-y-2 shadow-lg">
+            <a href="#modelo" class="block px-4 py-2.5 rounded-xl text-base font-medium text-stone-800 hover:bg-paqha-sand">6 Pilares del Comercio Justo</a>
+            <a href="#galeria-origen" class="block px-4 py-2.5 rounded-xl text-base font-medium text-stone-800 hover:bg-paqha-sand">Crónica Visual Documental</a>
+            <a href="#catalogo" class="block px-4 py-2.5 rounded-xl text-base font-medium text-stone-800 hover:bg-paqha-sand">Catálogo con Trazabilidad</a>
+            <a href="#ruta-azuay" class="block px-4 py-2.5 rounded-xl text-base font-medium text-stone-800 hover:bg-paqha-sand">Ruta Cantonal (7 Cantones)</a>
+            <div class="pt-3 border-t border-stone-200">
+                <a href="#contacto" class="block w-full text-center px-5 py-3 rounded-full bg-paqha-terracotta text-white font-semibold shadow">
+                    Alianzas B2B y Cotizaciones
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION CON FOTOGRAFÍA LOCAL 1.jpeg (GUALACEO) -->
+    <section class="relative overflow-hidden pt-10 pb-20 lg:pt-16 lg:pb-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Columna Narrativa -->
+                <div class="lg:col-span-6 space-y-7">
+                    <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-paqha-sand border border-paqha-gold/40 text-paqha-indigo text-xs sm:text-sm font-semibold">
+                        <span class="w-2.5 h-2.5 rounded-full bg-paqha-emerald animate-pulse"></span>
+                        <span>Red de Comercio Justo · 7 Cantones del Azuay, Ecuador</span>
+                    </div>
+
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.35rem] font-bold text-paqha-indigo leading-[1.12] tracking-tight">
+                        Tejiendo dignidad y <span class="text-paqha-terracotta italic">comercio justo</span> desde el corazón del Azuay.
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-stone-600 leading-relaxed">
+                        En <strong>PAQHA</strong> articulamos directamente a maestras tejedoras, toquilleras, alfareros, orfebres y familias agroecológicas del austro ecuatoriano con mercados éticos. Garantizamos pago justo sin intermediación abusiva, trazabilidad documental y preservación de nuestros saberes ancestrales.
+                    </p>
+
+                    <!-- CTAs -->
+                    <div class="flex flex-col sm:flex-row gap-4 pt-1">
+                        <a href="#catalogo" class="px-7 py-4 rounded-full bg-paqha-terracotta hover:bg-paqha-terracottaDark text-white font-semibold text-center shadow-lg shadow-paqha-terracotta/25 transition-all flex items-center justify-center gap-2.5">
+                            <span>Auditar Catálogo con Trazabilidad</span>
+                            <i class="fa-solid fa-magnifying-glass-chart"></i>
+                        </a>
+                        <a href="#ruta-azuay" class="px-7 py-4 rounded-full bg-white hover:bg-paqha-sand text-paqha-indigo border border-stone-300 font-semibold text-center transition-all flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-map-location-dot text-paqha-terracotta"></i>
+                            <span>Explorar 7 Cantones</span>
+                        </a>
+                    </div>
+
+                    <!-- Métricas Verificadas Hero -->
+                    <div class="pt-6 border-t border-stone-200/90 grid grid-cols-3 gap-4 sm:gap-6">
+                        <div>
+                            <span class="font-serif text-2xl sm:text-3xl font-bold text-paqha-terracotta block">+320</span>
+                            <span class="text-xs font-semibold text-paqha-indigo block mt-0.5">Familias artesanas</span>
+                            <span class="text-[11px] text-stone-500">Organizadas en asociaciones</span>
+                        </div>
+                        <div>
+                            <span class="font-serif text-2xl sm:text-3xl font-bold text-paqha-indigo block">7</span>
+                            <span class="text-xs font-semibold text-paqha-indigo block mt-0.5">Cantones del Azuay</span>
+                            <span class="text-[11px] text-stone-500">Del páramo al valle cálido</span>
+                        </div>
+                        <div>
+                            <span class="font-serif text-2xl sm:text-3xl font-bold text-paqha-emerald block">78%</span>
+                            <span class="text-xs font-semibold text-paqha-indigo block mt-0.5">Retorno directo al productor</span>
+                            <span class="text-[11px] text-stone-500">Sin intermediarios abusivos</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Fotografía Principal (1.jpeg) -->
+                <div class="lg:col-span-6 relative">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-[4/3] lg:aspect-[16/13] bg-stone-200 group">
+                        <img 
+                            src="1.jpeg" 
+                            data-alt-ext="1.jpg"
+                            data-fallback="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=1200&q=85"
+                            alt="Maestra tejedora de macanas en técnica ikat trabajando en telar de cintura en Gualaceo, Azuay"
+                            class="w-full h-full object-cover img-zoom"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-paqha-indigoDeep/85 via-paqha-indigoDeep/15 to-transparent"></div>
+                        
+                        <!-- Sello superior derecho -->
+                        <div class="absolute top-4 right-4">
+                            <span class="px-3.5 py-1.5 rounded-full bg-white/95 backdrop-blur-md text-paqha-indigo text-xs font-bold shadow flex items-center gap-2">
+                                <i class="fa-solid fa-certificate text-paqha-terracotta"></i>
+                                <span>Origen Verificado · Gualaceo</span>
+                            </span>
+                        </div>
+
+                        <!-- Ficha Documental Flotante -->
+                        <div class="absolute bottom-5 left-5 right-5 bg-white/95 backdrop-blur-md p-4 sm:p-5 rounded-2xl shadow-lg border border-stone-100">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                                <div>
+                                    <span class="text-[11px] font-bold uppercase tracking-wider text-paqha-terracotta">Asociación de Tejedoras de Bulzhún</span>
+                                    <h2 class="font-serif font-bold text-paqha-indigo text-base sm:text-lg">Telar de Cintura y Técnica Ikat Ancestral</h2>
+                                    <p class="text-xs text-stone-600 mt-0.5">Hilos teñidos con nogal, añil y cochinilla · Gualaceo, Azuay</p>
+                                </div>
+                                <span class="self-start sm:self-center px-3.5 py-1.5 rounded-xl bg-paqha-emerald text-white text-xs font-bold shrink-0 shadow-sm">
+                                    78% Retorno Directo
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: NUESTRO MODELO - LOS 6 PILARES DEL COMERCIO JUSTO EN EL AZUAY (2.jpeg) -->
+    <section id="modelo" class="py-20 bg-white border-y border-stone-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-16">
+                <div class="lg:col-span-6 order-2 lg:order-1">
+                    <div class="relative rounded-3xl overflow-hidden shadow-xl border-4 border-paqha-cream aspect-[16/11] bg-stone-200 group">
+                        <img 
+                            src="2.jpeg" 
+                            data-alt-ext="2.jpg"
+                            data-fallback="https://images.unsplash.com/photo-1590736969955-71cc94901144?auto=format&fit=crop&w=1200&q=85"
+                            alt="Cooperativa de mujeres tejedoras de sombreros de paja toquilla al aire libre en Sígsig, Azuay"
+                            class="w-full h-full object-cover img-zoom"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-paqha-indigoDeep/80 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-4 left-5 right-5 flex items-center justify-between text-white">
+                            <div>
+                                <span class="text-[11px] uppercase tracking-widest text-paqha-gold font-bold block">Cooperativismo Rural</span>
+                                <p class="font-serif text-base sm:text-lg font-semibold">Tejedoras de Paja Toquilla · Cantón Sígsig</p>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-white/20 backdrop-blur-md text-xs font-semibold border border-white/30">
+                                Patrimonio UNESCO
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-6 space-y-5 order-1 lg:order-2">
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-paqha-terracotta">Estándares Internacionales WFTO</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-paqha-indigo leading-tight">
+                        Nuestro Modelo: Los 6 Pilares del Comercio Justo en el Azuay
+                    </h2>
+                    <p class="text-stone-600 leading-relaxed">
+                        En kichwa, <strong>PAQHA</strong> evoca el brote limpio que nace de la tierra fértil. Construimos relaciones comerciales éticas de largo plazo basadas en la dignidad humana, la equidad de género y la transparencia económica en cada parroquia del austro.
+                    </p>
+                    <p class="text-stone-600 leading-relaxed">
+                        Operamos bajo los principios de la <strong>Organización Mundial del Comercio Justo (WFTO)</strong> y la Economía Popular y Solidaria del Ecuador, asegurando que las asociaciones rurales mantengan la soberanía sobre sus diseños, precios y excedentes.
+                    </p>
+                    <div class="pt-2 flex flex-wrap gap-3">
+                        <span class="px-3.5 py-1.5 rounded-full bg-paqha-cream border border-stone-200 text-xs font-semibold text-paqha-indigo">
+                            <i class="fa-solid fa-check text-paqha-emerald mr-1.5"></i>Anticipo del 50% al confirmar pedido
+                        </span>
+                        <span class="px-3.5 py-1.5 rounded-full bg-paqha-cream border border-stone-200 text-xs font-semibold text-paqha-indigo">
+                            <i class="fa-solid fa-check text-paqha-emerald mr-1.5"></i>82% Liderazgo Femenino Rural
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grid de los 6 Pilares WFTO -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-paqha-cream rounded-3xl p-7 border border-stone-200/80 card-hover">
+                    <div class="w-12 h-12 rounded-2xl bg-paqha-terracotta/10 text-paqha-terracotta flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-hand-holding-dollar"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-paqha-indigo mb-2.5">1. Pago Anticipado y Precio Justo</h3>
+                    <p class="text-sm text-stone-600 leading-relaxed">
+                        Calculamos precios participativos valorando horas reales de oficio, materia prima local y bienestar familiar. Entregamos el 50% por adelantado para financiar insumos sin endeudamiento.
+                    </p>
+                </div>
+
+                <div class="bg-paqha-cream rounded-3xl p-7 border border-stone-200/80 card-hover">
+                    <div class="w-12 h-12 rounded-2xl bg-paqha-indigo/10 text-paqha-indigo flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-link-slash"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-paqha-indigo mb-2.5">2. Cero Intermediación Abusiva</h3>
+                    <p class="text-sm text-stone-600 leading-relaxed">
+                        Eliminamos las cadenas especulativas que históricamente pagaban centavos por días de trabajo. Conectamos directamente a las asociaciones del Azuay con compradores conscientes.
+                    </p>
+                </div>
+
+                <div class="bg-paqha-cream rounded-3xl p-7 border border-stone-200/80 card-hover">
+                    <div class="w-12 h-12 rounded-2xl bg-rose-100 text-rose-800 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-venus"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-paqha-indigo mb-2.5">3. Equidad de Género y Liderazgo Femenino</h3>
+                    <p class="text-sm text-stone-600 leading-relaxed">
+                        El 82% de nuestras integrantes son mujeres rurales tejedoras, ceramistas y agricultoras que fortalecen su autonomía económica y liderazgo comunitario desde sus propios territorios.
+                    </p>
+                </div>
+
+                <div class="bg-paqha-cream rounded-3xl p-7 border border-stone-200/80 card-hover">
+                    <div class="w-12 h-12 rounded-2xl bg-paqha-gold/20 text-amber-800 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-landmark"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-paqha-indigo mb-2.5">4. Preservación del Patrimonio Vivo</h3>
+                    <p class="text-sm text-stone-600 leading-relaxed">
+                        Salvaguardamos técnicas declaradas Patrimonio Cultural Inmaterial: el tejido ikat en macanas de Gualaceo, la paja toquilla de Sígsig, la filigrana de Chordeleg y la cerámica de Cuenca.
+                    </p>
+                </div>
+
+                <div class="bg-paqha-cream rounded-3xl p-7 border border-stone-200/80 card-hover">
+                    <div class="w-12 h-12 rounded-2xl bg-paqha-emerald/15 text-paqha-emerald flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-paqha-indigo mb-2.5">5. Producción Agroecológica y Cero Químicos</h3>
+                    <p class="text-sm text-stone-600 leading-relaxed">
+                        Priorizamos tintes botánicos (nogal, chilca, cochinilla), plata certificada, cerámica libre de plomo y cultivos agroecológicos de sombra que protegen los páramos y ríos del Azuay.
+                    </p>
+                </div>
+
+                <div class="bg-paqha-cream rounded-3xl p-7 border border-stone-200/80 card-hover">
+                    <div class="w-12 h-12 rounded-2xl bg-sky-100 text-sky-800 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-barcode"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-paqha-indigo mb-2.5">6. Trazabilidad y Transparencia Total</h3>
+                    <p class="text-sm text-stone-600 leading-relaxed">
+                        Cada creación porta su etiqueta documental PAQHA con el nombre del colectivo, cantón de origen y la auditoría porcentual exacta del destino de cada dólar pagado.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CRÓNICA VISUAL DOCUMENTAL EN 3 PANELES (1.jpeg, 2.jpeg, 3.jpeg) -->
+    <section id="galeria-origen" class="py-20 andean-pattern">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+                <div class="space-y-2 max-w-2xl">
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-paqha-terracotta">Crónica Documental del Austro</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-paqha-indigo">
+                        Rostros, Talleres y Trazabilidad Viva
+                    </h2>
+                    <p class="text-stone-600 text-sm sm:text-base">
+                        Tres momentos esenciales de nuestra cadena ética: el saber ancestral del telar, la fuerza de la cooperativa y la certificación de origen.
+                    </p>
+                </div>
+                <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-stone-200 text-xs font-bold text-paqha-indigo shadow-sm self-start md:self-auto">
+                    <i class="fa-solid fa-camera-retro text-paqha-terracotta"></i>
+                    <span>Archivo Documental PAQHA Azuay</span>
+                </span>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Panel 1: 1.jpeg -->
+                <figure class="bg-white rounded-3xl overflow-hidden shadow-md border border-stone-200/80 flex flex-col justify-between group">
+                    <div class="relative aspect-[4/3] overflow-hidden bg-stone-200">
+                        <img 
+                            src="1.jpeg" 
+                            data-alt-ext="1.jpg"
+                            data-fallback="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=900&q=85"
+                            alt="Maestra artesana de Gualaceo tejiendo macana ikat en telar de cintura"
+                            class="w-full h-full object-cover img-zoom"
+                        >
+                        <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-paqha-indigo/90 text-white text-xs font-bold">
+                            01 · Gualaceo
+                        </span>
+                    </div>
+                    <figcaption class="p-6 space-y-2">
+                        <h3 class="font-serif text-xl font-bold text-paqha-indigo">Gualaceo · Telar de Cintura y Técnica Ikat</h3>
+                        <p class="text-sm text-stone-600 leading-relaxed">
+                            En las parroquias rurales de Gualaceo, las madejas de algodón se anudan y tiñen con plantas andinas antes de cobrar vida en el telar de cintura, creando geometrías heredadas por generaciones.
+                        </p>
+                    </figcaption>
+                </figure>
+
+                <!-- Panel 2: 2.jpeg -->
+                <figure class="bg-white rounded-3xl overflow-hidden shadow-md border border-stone-200/80 flex flex-col justify-between group">
+                    <div class="relative aspect-[4/3] overflow-hidden bg-stone-200">
+                        <img 
+                            src="2.jpeg" 
+                            data-alt-ext="2.jpg"
+                            data-fallback="https://images.unsplash.com/photo-1590736969955-71cc94901144?auto=format&fit=crop&w=900&q=85"
+                            alt="Cooperativa de mujeres tejedoras de sombreros de paja toquilla en Sígsig"
+                            class="w-full h-full object-cover img-zoom"
+                        >
+                        <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-paqha-emerald/95 text-white text-xs font-bold">
+                            02 · Sígsig
+                        </span>
+                    </div>
+                    <figcaption class="p-6 space-y-2">
+                        <h3 class="font-serif text-xl font-bold text-paqha-indigo">Sígsig · Cooperativas de Paja Toquilla</h3>
+                        <p class="text-sm text-stone-600 leading-relaxed">
+                            Reunidas en minga y trabajo asociativo, las maestras de Sígsig entrelazan finas hebras de paja toquilla. La organización colectiva les permite negociar precios justos y fondos de bienestar.
+                        </p>
+                    </figcaption>
+                </figure>
+
+                <!-- Panel 3: 3.jpeg -->
+                <figure class="bg-white rounded-3xl overflow-hidden shadow-md border border-stone-200/80 flex flex-col justify-between group">
+                    <div class="relative aspect-[4/3] overflow-hidden bg-stone-200">
+                        <img 
+                            src="3.jpeg" 
+                            data-alt-ext="3.jpg"
+                            data-fallback="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=900&q=85"
+                            alt="Bodegón de productos artesanales y agroecológicos con etiquetas de Comercio Justo PAQHA Azuay"
+                            class="w-full h-full object-cover img-zoom"
+                        >
+                        <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-paqha-terracotta/95 text-white text-xs font-bold">
+                            03 · Trazabilidad Directa
+                        </span>
+                    </div>
+                    <figcaption class="p-6 space-y-2">
+                        <h3 class="font-serif text-xl font-bold text-paqha-indigo">Trazabilidad Directa · Del Taller a tus Manos</h3>
+                        <p class="text-sm text-stone-600 leading-relaxed">
+                            Cada pieza —desde la cerámica bruñida de Cuenca hasta el café de altura de Yunguilla— lleva el sello físico y digital PAQHA que certifica su origen y distribución justa del valor.
+                        </p>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: CATÁLOGO INTERACTIVO CON TRAZABILIDAD VERIFICADA (BANNER 3.jpeg) -->
+    <section id="catalogo" class="py-20 bg-white border-t border-stone-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Banner Destacado del Catálogo con 3.jpeg -->
+            <div class="rounded-3xl overflow-hidden bg-paqha-indigo text-white mb-14 shadow-xl grid grid-cols-1 lg:grid-cols-12">
+                <div class="lg:col-span-7 p-8 sm:p-10 lg:p-12 flex flex-col justify-center space-y-4">
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-paqha-gold">Auditoría Abierta al Consumidor</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold leading-tight">
+                        Catálogo con Trazabilidad Verificada
+                    </h2>
+                    <p class="text-slate-200 text-sm sm:text-base leading-relaxed max-w-2xl">
+                        Filtra por oficio patrimonial y selecciona <strong>«Ver Trazabilidad y Precio Justo»</strong> en cualquier producto para auditar el desglose porcentual en 4 componentes verificados.
+                    </p>
+                </div>
+                <div class="lg:col-span-5 relative min-h-[240px] bg-stone-800">
+                    <img 
+                        src="3.jpeg" 
+                        data-alt-ext="3.jpg"
+                        data-fallback="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=85"
+                        alt="Bodegón artesanal con etiquetas PAQHA Azuay Comercio Justo"
+                        class="w-full h-full object-cover"
+                    >
+                    <div class="absolute inset-0 bg-gradient-to-r from-paqha-indigo via-paqha-indigo/25 to-transparent hidden lg:block"></div>
+                </div>
+            </div>
+
+            <!-- Barra de Filtros por Categoría -->
+            <div class="flex flex-wrap items-center justify-between gap-4 mb-10">
+                <div id="catalog-filters" class="flex flex-wrap gap-2">
+                    <button data-filter="todos" class="filter-btn active px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-paqha-indigo text-white transition shadow-sm">
+                        Todos (6)
+                    </button>
+                    <button data-filter="textiles-fibra" class="filter-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-paqha-sand text-stone-700 hover:bg-stone-200 transition">
+                        Textiles y Fibra
+                    </button>
+                    <button data-filter="orfebreria-barro" class="filter-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-paqha-sand text-stone-700 hover:bg-stone-200 transition">
+                        Orfebrería y Barro
+                    </button>
+                    <button data-filter="agroecologia" class="filter-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-paqha-sand text-stone-700 hover:bg-stone-200 transition">
+                        Agroecología
+                    </button>
+                </div>
+
+                <span class="text-xs text-stone-500 font-medium">
+                    <i class="fa-solid fa-scale-balanced text-paqha-terracotta mr-1"></i> Precios auditados bajo estándares WFTO
+                </span>
+            </div>
+
+            <!-- Grid de Productos -->
+            <div id="catalog-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Renderizado dinámico con JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: RUTA CANTONAL INTERACTIVA DEL AZUAY (7 CANTONES) -->
+    <section id="ruta-azuay" class="py-20 bg-paqha-indigoDeep text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-paqha-terracotta/15 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3 pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="max-w-3xl mb-12 space-y-3">
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-paqha-gold">Territorio y Comunidades Activas</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">
+                    Ruta Cantonal del Comercio Justo en el Azuay
+                </h2>
+                <p class="text-slate-300 text-sm sm:text-base">
+                    Recorre los 7 cantones azuayos articulados en la red PAQHA. Selecciona cada cantón para conocer sus familias activas, especialidad patrimonial, historia e impacto verificado.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Tabs de los 7 Cantones -->
+                <div class="lg:col-span-5 grid grid-cols-2 gap-3" id="canton-buttons">
+                    <!-- Generado dinámicamente por JS -->
+                </div>
+
+                <!-- Tarjeta Detalle del Cantón -->
+                <div class="lg:col-span-7 bg-slate-800/85 backdrop-blur-md border border-slate-700 rounded-3xl p-6 sm:p-8 shadow-2xl" id="canton-detail-card">
+                    <!-- Generado dinámicamente por JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: ALIANZAS B2B, TIENDAS ÉTICAS Y REGALOS CORPORATIVOS -->
+    <section id="contacto" class="py-20 bg-paqha-cream border-t border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                <!-- Columna Información B2B -->
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-paqha-terracotta">Comercialización Ética y Mayorista</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-paqha-indigo">
+                        Alianzas B2B, Tiendas Éticas y Regalos Corporativos
+                    </h2>
+                    <p class="text-stone-600 text-sm sm:text-base leading-relaxed">
+                        Abastecemos a concept stores, hoteles boutique, exportadores de comercio justo, regalos corporativos con propósito e instituciones. Solicita nuestro tarifario mayorista con tiempos de elaboración artesanal y certificación de origen.
+                    </p>
+
+                    <div class="space-y-4 pt-2">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-white border border-stone-200 text-paqha-terracotta flex items-center justify-center shrink-0 shadow-sm">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-sm text-paqha-indigo">Centro de Acopio y Showroom PAQHA</h4>
+                                <p class="text-sm text-stone-600">Calle Larga y Hermano Miguel, Centro Histórico · Cuenca, Azuay, Ecuador</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-white border border-stone-200 text-paqha-emerald flex items-center justify-center shrink-0 shadow-sm">
+                                <i class="fa-brands fa-whatsapp text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-sm text-paqha-indigo">Coordinación Comercial Directa</h4>
+                                <p class="text-sm text-stone-600">+593 99 842 6190 · Lunes a Sábado (09h00 – 18h00 ECT)</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-white border border-stone-200 text-paqha-indigo flex items-center justify-center shrink-0 shadow-sm">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-sm text-paqha-indigo">Alianzas y Exportación</h4>
+                                <p class="text-sm text-stone-600">alianzas@paqha-azuay.ec</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulario Interactivo Conectado con el Catálogo -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white rounded-3xl p-6 sm:p-10 border border-stone-200/90 shadow-sm">
+                        <form id="contact-form" class="space-y-5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="nombre" class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-2">Nombre o Empresa *</label>
+                                    <input type="text" id="nombre" required placeholder="Ej. Elena Villavicencio / Tienda Raíces" class="w-full px-4 py-3 rounded-xl bg-paqha-cream border border-stone-300 text-sm focus:outline-none focus:border-paqha-terracotta focus:ring-2 focus:ring-paqha-terracotta/20">
+                                </div>
+                                <div>
+                                    <label for="email" class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-2">Correo Electrónico *</label>
+                                    <input type="email" id="email" required placeholder="contacto@empresa.com" class="w-full px-4 py-3 rounded-xl bg-paqha-cream border border-stone-300 text-sm focus:outline-none focus:border-paqha-terracotta focus:ring-2 focus:ring-paqha-terracotta/20">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="perfil" class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-2">Modalidad de Alianza *</label>
+                                    <select id="perfil" class="w-full px-4 py-3 rounded-xl bg-paqha-cream border border-stone-300 text-sm focus:outline-none focus:border-paqha-terracotta focus:ring-2 focus:ring-paqha-terracotta/20">
+                                        <option value="Tienda Ética / Concept Store">Tienda Ética / Concept Store</option>
+                                        <option value="Cotización Mayorista / Exportación">Cotización Mayorista / Exportación</option>
+                                        <option value="Regalos Corporativos con Propósito">Regalos Corporativos con Propósito</option>
+                                        <option value="Hotel Boutique / Turismo Comunitario">Hotel Boutique / Turismo Comunitario</option>
+                                        <option value="Asociación Productora del Azuay">Asociación Productora del Azuay</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="producto-select" class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-2">Producto o Línea de Interés</label>
+                                    <select id="producto-select" class="w-full px-4 py-3 rounded-xl bg-paqha-cream border border-stone-300 text-sm focus:outline-none focus:border-paqha-terracotta focus:ring-2 focus:ring-paqha-terracotta/20">
+                                        <option value="Catálogo Completo del Azuay">Catálogo Completo del Azuay</option>
+                                        <option value="Macana Tradicional Ikat en Algodón y Tintes Naturales">Macana Tradicional Ikat (Gualaceo)</option>
+                                        <option value="Sombrero Fino de Paja Toquilla Tejido a Mano">Sombrero Fino de Paja Toquilla (Sígsig)</option>
+                                        <option value="Candongas de Filigrana en Plata 950">Candongas de Filigrana en Plata 950 (Chordeleg)</option>
+                                        <option value="Cerámica Bruñida de La Convención del 45">Cerámica Bruñida de La Convención del 45 (Cuenca)</option>
+                                        <option value="Tzawar Mishki y Café Agroecológico de Altura">Tzawar Mishki y Café de Altura (Nabón / Yunguilla)</option>
+                                        <option value="Caja Patrimonial PAQHA - Colección Azuay">Caja Patrimonial PAQHA - Colección Azuay (Multicantón)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="mensaje" class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-2">Detalles de tu Pedido o Consulta *</label>
+                                <textarea id="mensaje" rows="3" required placeholder="Indícanos cantidades estimadas, ciudad o país de destino, o requerimientos personalizados..." class="w-full px-4 py-3 rounded-xl bg-paqha-cream border border-stone-300 text-sm focus:outline-none focus:border-paqha-terracotta focus:ring-2 focus:ring-paqha-terracotta/20"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full py-4 rounded-full bg-paqha-terracotta hover:bg-paqha-terracottaDark text-white font-semibold shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Solicitar Dossier y Tarifario de Comercio Justo</span>
+                            </button>
+                        </form>
+
+                        <!-- Confirmación visual sin alert() -->
+                        <div id="form-feedback" class="hidden mt-5 p-4 rounded-2xl bg-paqha-emerald/10 border border-paqha-emerald/30 text-paqha-indigo text-sm">
+                            <div class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-paqha-emerald text-lg mt-0.5"></i>
+                                <div>
+                                    <p class="font-bold">¡Solicitud enviada correctamente a PAQHA Azuay!</p>
+                                    <p id="form-feedback-text" class="text-xs mt-1 text-stone-700"></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER PROFESIONAL -->
+    <footer class="bg-paqha-indigoDeep text-slate-300 pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-800">
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-paqha-terracotta flex items-center justify-center text-white">
+                            <svg class="w-6 h-6" viewBox="0 0 36 36" fill="none">
+                                <path d="M15 3H21V9H27V15H33V21H27V27H21V33H15V27H9V21H3V15H9V9H15V3Z" stroke="currentColor" stroke-width="2.2"/>
+                                <circle cx="18" cy="18" r="3.5" fill="#D4A359"/>
+                            </svg>
+                        </div>
+                        <span class="font-serif text-2xl font-bold text-white tracking-wider">PAQHA</span>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Red de Comercio Justo, economía solidaria y preservación del patrimonio artesanal y agroecológico de los 7 cantones del Azuay.
+                    </p>
+                    <p class="text-xs text-paqha-gold font-semibold">
+                        <i class="fa-solid fa-location-dot mr-1.5"></i> Cuenca, Azuay, Ecuador
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white text-sm uppercase tracking-wider mb-4">Cantones Articulados</h4>
+                    <ul class="space-y-2 text-sm text-slate-400">
+                        <li>Cuenca · Cerámica Bruñida y Bordados</li>
+                        <li>Gualaceo · Macanas Ikat y Tintes Naturales</li>
+                        <li>Sígsig · Sombreros Finos Paja Toquilla</li>
+                        <li>Chordeleg · Filigrana en Plata 950</li>
+                        <li>Paute, Nabón y Santa Isabel / Yunguilla</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white text-sm uppercase tracking-wider mb-4">Explorar</h4>
+                    <ul class="space-y-2 text-sm text-slate-400">
+                        <li><a href="#modelo" class="hover:text-paqha-gold transition">6 Pilares WFTO</a></li>
+                        <li><a href="#galeria-origen" class="hover:text-paqha-gold transition">Crónica Visual Documental</a></li>
+                        <li><a href="#catalogo" class="hover:text-paqha-gold transition">Catálogo con Trazabilidad</a></li>
+                        <li><a href="#ruta-azuay" class="hover:text-paqha-gold transition">Ruta Cantonal Azuay</a></li>
+                        <li><a href="#contacto" class="hover:text-paqha-gold transition">Alianzas B2B</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-white text-sm uppercase tracking-wider mb-4">Garantía de Trazabilidad</h4>
+                    <div class="p-4 rounded-2xl bg-slate-800/80 border border-slate-700 space-y-2">
+                        <p class="text-xs font-semibold text-paqha-gold uppercase tracking-wider">Estándar WFTO & EPS</p>
+                        <p class="text-xs text-slate-300 leading-relaxed">
+                            Todas las piezas de PAQHA cumplen con auditoría abierta de precios, equidad de género y respeto ambiental en Cuenca, Azuay, Ecuador.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+                <p>© 2026 PAQHA · Comercio Justo del Azuay · Cuenca, Azuay, Ecuador. Todos los derechos reservados.</p>
+                <p>Patrimonio vivo tejido con dignidad en el Austro Ecuatoriano.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL INTERACTIVO DE AUDITORÍA DE PRECIO JUSTO Y TRAZABILIDAD -->
+    <div id="traceability-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-paqha-indigoDeep/80 backdrop-blur-sm">
+        <div class="bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl border border-stone-200 max-h-[92vh] flex flex-col">
+            <!-- Cabecera con Imagen -->
+            <div class="relative h-56 sm:h-64 bg-stone-200 shrink-0">
+                <img id="modal-img" src="" alt="" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-paqha-indigoDeep/90 via-paqha-indigoDeep/30 to-transparent"></div>
+                <button id="close-modal-btn" aria-label="Cerrar auditoría" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/95 hover:bg-white text-paqha-indigo flex items-center justify-center shadow-md transition">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+                <div class="absolute bottom-4 left-6 right-6 text-white">
+                    <span id="modal-canton" class="inline-block px-3 py-1 rounded-full bg-paqha-terracotta text-xs font-bold uppercase tracking-wider mb-1.5"></span>
+                    <h3 id="modal-title" class="font-serif text-2xl sm:text-3xl font-bold leading-tight"></h3>
+        // 1. Catálogo de Productos del Azuay mapeado directamente a 1.jpeg, 2.jpeg, 3.jpeg, 4.jpeg, 5.jpeg y 6.jpeg
+        const productsData = [
+            {
+                id: 1,
+                category: 'textiles-fibra',
+                categoryLabel: 'Textiles y Fibra',
+                selectValue: 'Macana Tradicional Ikat en Algodón y Tintes Naturales',
+                title: 'Macana Tradicional Ikat en Algodón y Tintes Naturales',
+                canton: 'Gualaceo, Azuay',
+                collective: 'Asociación de Tejedoras de Bulzhún y San Pedro',
+                price: '$85.00 USD',
+                producerPct: 64,
+                materialPct: 14,
+                communityPct: 12,
+                opsPct: 10,
+                image: '1.jpeg',
+                altExt: '1.jpg',
+                fallback: 'https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=900&q=85',
+                story: 'Tejida en telar de cintura mediante la técnica patrimonial del amarrado (ikat) y teñida naturalmente con nogal, añil y cochinilla. Cada pieza toma hasta 24 días de trabajo artesanal y lleva flecos anudados a mano.'
+            },
+            {
+                id: 2,
+                category: 'textiles-fibra',
+                categoryLabel: 'Textiles y Fibra',
+                selectValue: 'Sombrero Fino de Paja Toquilla Tejido a Mano',
+                title: 'Sombrero Fino de Paja Toquilla Tejido a Mano',
+                canton: 'Sígsig, Azuay',
+                collective: 'Cooperativa de Toquilleras María Auxiliadora (ASOTOMA)',
+                price: '$115.00 USD',
+                producerPct: 66,
+                materialPct: 12,
+                communityPct: 13,
+                opsPct: 9,
+                image: '2.jpeg',
+                altExt: '2.jpg',
+                fallback: 'https://images.unsplash.com/photo-1590736969955-71cc94901144?auto=format&fit=crop&w=900&q=85',
+                story: 'Patrimonio Cultural Inmaterial de la Humanidad (UNESCO). Tejido hebra por hebra por la cooperativa de mujeres de Sígsig utilizando fibra sostenible de Carludovica palmata y hormado artesanal.'
+            },
+            {
+                id: 3,
+                category: 'orfebreria-barro',
+                categoryLabel: 'Orfebrería y Barro',
+                selectValue: 'Candongas de Filigrana en Plata 950',
+                title: 'Candongas de Filigrana en Plata 950',
+                canton: 'Chordeleg, Azuay',
+                collective: 'Colectivo de Orfebres Patrimoniales de Chordeleg',
+                price: '$72.00 USD',
+                producerPct: 60,
+                materialPct: 20,
+                communityPct: 11,
+                opsPct: 9,
+                image: '4.jpeg',
+                altExt: '4.jpg',
+                fallback: 'https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=85',
+                story: 'Chordeleg, Ciudad Creativa de la UNESCO, preserva el arte de hilar plata fina 950 y entrelazarla manualmente en encajes metálicos inspirados en la flora andina del Azuay.'
+            },
+            {
+                id: 4,
+                category: 'orfebreria-barro',
+                categoryLabel: 'Orfebrería y Barro',
+                selectValue: 'Cerámica Bruñida de La Convención del 45',
+                title: 'Cerámica Bruñida de La Convención del 45',
+                canton: 'Cuenca, Azuay',
+                collective: 'Alfareros de La Convención del 45 y Sinincay',
+                price: '$54.00 USD',
+                producerPct: 62,
+                materialPct: 16,
+                communityPct: 12,
+                opsPct: 10,
+                image: '5.jpeg',
+                altExt: '5.jpg',
+                fallback: 'https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=900&q=85',
+                story: 'Arcilla roja del austro modelada en torno tradicional, bruñida a mano con piedra de río y decorada con engobes minerales naturales 100% libres de plomo.'
+            },
+            {
+                id: 5,
+                category: 'agroecologia',
+                categoryLabel: 'Agroecología',
+                selectValue: 'Tzawar Mishki y Café Agroecológico de Altura',
+                title: 'Tzawar Mishki y Café Agroecológico de Altura',
+                canton: 'Nabón / Yunguilla, Azuay',
+                collective: 'Red Agroecológica de Nabón y Valle de Yunguilla',
+                price: '$26.00 USD',
+                producerPct: 63,
+                materialPct: 17,
+                communityPct: 12,
+                opsPct: 8,
+                image: '6.jpeg',
+                altExt: '6.jpg',
+                fallback: 'https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=900&q=85',
+                story: 'Néctar ancestral de penco andino (Tzawar Mishki) cosechado de forma sostenible en los páramos de Nabón junto a granos arábigos de sombra cultivados en el bosque nublado de Yunguilla.'
+            },
+            {
+                id: 6,
+                category: 'textiles-fibra',
+                categoryLabel: 'Textiles y Fibra',
+                selectValue: 'Caja Patrimonial PAQHA - Colección Azuay',
+                title: 'Caja Patrimonial PAQHA · Colección del Austro',
+                canton: 'Multicantón · Azuay',
+                collective: 'Red Integrada de Asociaciones PAQHA Azuay',
+                price: '$145.00 USD',
+                producerPct: 65,
+                materialPct: 15,
+                communityPct: 12,
+                opsPct: 8,
+                image: '3.jpeg',
+                altExt: '3.jpg',
+                fallback: 'https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=900&q=85',
+                story: 'Selección curada de piezas emblemáticas del Azuay —macana ikat, sombrero fino de paja toquilla, vasija bruñida y café de altura— con etiquetas individuales de origen y auditoría.'
+            }
+        ];
+
+        // 2. Ruta Cantonal Interactiva del Azuay (Los 7 Cantones con fotografía asignada 1.jpeg a 6.jpeg)
+        const cantonsData = [
+            {
+                id: 'gualaceo',
+                name: 'Gualaceo',
+                subtitle: 'Jardín del Azuay',
+                image: '1.jpeg',
+                altExt: '1.jpg',
+                fallback: 'https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=900&q=85',
+                families: '74 Familias Activas',
+                associations: '3 Asociaciones (Bulzhún, San Pedro de los Olivos y Certag)',
+                specialty: 'Tejido de macanas en técnica Ikat, tintes botánicos naturales y calzado artesanal.',
+                description: 'Las maestras tejedoras de Gualaceo mantienen vivo el amarrado ikat declarado Patrimonio Cultural Inmaterial del Ecuador, utilizando exclusivamente tintes extraídos de nogal, añil y cochinilla.',
+                impact: '78% de retorno directo al taller y banco comunitario de hilos orgánicos.'
+            },
+            {
+                id: 'sigsig',
+                name: 'Sígsig',
+                subtitle: 'Cuna de la Paja Toquilla',
+                image: '2.jpeg',
+                altExt: '2.jpg',
+                fallback: 'https://images.unsplash.com/photo-1590736969955-71cc94901144?auto=format&fit=crop&w=900&q=85',
+                families: '62 Familias Activas',
+                associations: '3 Cooperativas de Mujeres Toquilleras',
+                specialty: 'Tejido fino de sombreros de paja toquilla y cestería patrimonial.',
+                description: 'A través de mingas asociativas, las toquilleras de Sígsig comercializan sus sombreros con precios hasta un 45% superiores al pago tradicional de acopiadores informales.',
+                impact: 'Fondo comunitario dedicado a salud visual, iluminación y ergonomía en los talleres.'
+            },
+            {
+                id: 'chordeleg',
+                name: 'Chordeleg',
+                subtitle: 'Ciudad Creativa UNESCO',
+                image: '4.jpeg',
+                altExt: '4.jpg',
+                fallback: 'https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=85',
+                families: '48 Familias Activas',
+                associations: '2 Colectivos de Orfebres y Ceramistas',
+                specialty: 'Orfebrería en filigrana de plata 950 y oro, más alfarería tradicional.',
+                description: 'Facilitamos el acceso directo a plata certificada y trazable para pequeños talleres familiares, eliminando la dependencia de intermediarios en la comercialización de joyas.',
+                impact: 'Certificación de ley del metal y registro de horas de trabajo por cada joya.'
+            },
+            {
+                id: 'cuenca',
+                name: 'Cuenca',
+                subtitle: 'Capital Patrimonial del Austro',
+                image: '5.jpeg',
+                altExt: '5.jpg',
+                fallback: 'https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=900&q=85',
+                families: '85 Familias Activas',
+                associations: '4 Asociaciones Activas (La Convención del 45, Sinincay, Baños y Turi)',
+                specialty: 'Cerámica bruñida libre de plomo, bordados tradicionales y acabado fino de sombreros.',
+                description: 'En el corazón patrimonial del Azuay articulamos talleres familiares históricos que combinan técnicas alfareras de siglos con diseño utilitario contemporáneo para hogares y hoteles boutique.',
+                impact: 'Sede del Centro de Acopio, control de calidad y Showroom de Comercio Justo PAQHA.'
+            },
+            {
+                id: 'nabon',
+                name: 'Nabón',
+                subtitle: 'Patrimonio Vivo y Páramo',
+                image: '6.jpeg',
+                altExt: '6.jpg',
+                fallback: 'https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=900&q=85',
+                families: '18 Familias Activas',
+                associations: '2 Asociaciones Kichwas y Campesinas',
+                specialty: 'Tzawar Mishki (miel de penco), tejidos de lana de borrego y granos andinos.',
+                description: 'Comunidades de altura recuperan el aprovechamiento sostenible del agave andino (penco) y el hilado tradicional con huso, fortaleciendo la soberanía alimentaria local.',
+                impact: 'Programa activo de reforestación con pencos nativos para proteger vertientes de agua.'
+            },
+            {
+                id: 'yunguilla',
+                name: 'Santa Isabel / Yunguilla',
+                subtitle: 'Valle Subtropical del Jubones',
+                image: '6.jpeg',
+                altExt: '6.jpg',
+                fallback: 'https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=900&q=85',
+                families: '16 Familias Activas',
+                associations: '2 Redes de Productores Agroecológicos',
+                specialty: 'Café de altura bajo sombra, panela orgánica granulada y cacao fino de aroma.',
+                description: 'En el valle cálido de Yunguilla, pequeños finqueros cultivan café y caña de azúcar en sistemas agroforestales que conservan la biodiversidad del bosque nublado del Azuay.',
+                impact: 'Beneficio húmedo ecológico y tostado en origen con trazabilidad por lote.'
+            },
+            {
+                id: 'paute',
+                name: 'Paute',
+                subtitle: 'Valle Florícola y Frutícola',
+                image: '3.jpeg',
+                altExt: '3.jpg',
+                fallback: 'https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=900&q=85',
+                families: '21 Familias Activas',
+                associations: '2 Asociaciones Agroecológicas y de Fibras Naturales',
+                specialty: 'Cestería en duda y carrizo, conservas agroecológicas y cajas patrimoniales.',
+                description: 'En las riberas del río Paute acompañamos a familias agricultoras y tejedoras de fibras vegetales en la transformación limpia de cultivos locales con empaques biodegradables.',
+                impact: 'Transición verificada hacia huertos familiares 100% libres de agrotóxicos.'
+            }
+        ];
+
+        // 2. Ruta Cantonal Interactiva del Azuay (Los 7 Cantones)
+        const cantonsData = [
+            {
+                id: 'cuenca',
+                name: 'Cuenca',
+                subtitle: 'Capital Patrimonial del Austro',
+                families: '85 Familias Activas',
+                associations: '4 Asociaciones Activas (La Convención, Sinincay, Baños y Turi)',
+                specialty: 'Cerámica bruñida libre de plomo, bordados tradicionales y acabado fino de sombreros.',
+                description: 'En el corazón patrimonial del Azuay articulamos talleres familiares históricos que combinan técnicas alfareras de siglos con diseño utilitario contemporáneo para hogares y hoteles boutique.',
+                impact: 'Sede del Centro de Acopio, control de calidad y Showroom de Comercio Justo PAQHA.'
+            },
+            {
+                id: 'gualaceo',
+                name: 'Gualaceo',
+                subtitle: 'Jardín del Azuay',
+                families: '74 Familias Activas',
+                associations: '3 Asociaciones (Bulzhún, San Pedro de los Olivos y Certag)',
+                specialty: 'Tejido de macanas en técnica Ikat, tintes botánicos naturales y calzado artesanal.',
+                description: 'Las maestras tejedoras de Gualaceo mantienen vivo el amarrado ikat declarado Patrimonio Cultural Inmaterial del Ecuador, utilizando exclusivamente tintes extraídos de nogal, añil y cochinilla.',
+                impact: '78% de retorno directo al taller y banco comunitario de hilos orgánicos.'
+            },
+            {
+                id: 'sigsig',
+                name: 'Sígsig',
+                subtitle: 'Cuna de la Paja Toquilla',
+                families: '62 Familias Activas',
+                associations: '3 Cooperativas de Mujeres Toquilleras',
+                specialty: 'Tejido fino de sombreros de paja toquilla y cestería patrimonial.',
+                description: 'A través de mingas asociativas, las toquilleras de Sígsig comercializan sus sombreros con precios hasta un 45% superiores al pago tradicional de acopiadores informales.',
+                impact: 'Fondo comunitario dedicado a salud visual, iluminación y ergonomía en los talleres.'
+            },
+            {
+                id: 'chordeleg',
+                name: 'Chordeleg',
+                subtitle: 'Ciudad Creativa UNESCO',
+                families: '48 Familias Activas',
+                associations: '2 Colectivos de Orfebres y Ceramistas',
+                specialty: 'Orfebrería en filigrana de plata 950 y oro, más alfarería tradicional.',
+                description: 'Facilitamos el acceso directo a plata certificada y trazable para pequeños talleres familiares, eliminando la dependencia de intermediarios en la comercialización de joyas.',
+                impact: 'Certificación de ley del metal y registro de horas de trabajo por cada joya.'
+            },
+            {
+                id: 'paute',
+                name: 'Paute',
+                subtitle: 'Valle Florícola y Frutícola',
+                families: '21 Familias Activas',
+                associations: '2 Asociaciones Agroecológicas y de Fibras Naturales',
+                specialty: 'Cestería en duda y carrizo, conservas agroecológicas y flores deshidratadas.',
+                description: 'En las riberas del río Paute acompañamos a familias agricultoras y tejedoras de fibras vegetales en la transformación limpia de cultivos locales con empaques biodegradables.',
+                impact: 'Transición verificada hacia huertos familiares 100% libres de agrotóxicos.'
+            },
+            {
+                id: 'nabon',
+                name: 'Nabón',
+                subtitle: 'Patrimonio Vivo y Páramo',
+                families: '18 Familias Activas',
+                associations: '2 Asociaciones Kichwas y Campesinas',
+                specialty: 'Tzawar Mishki (miel de penco), tejidos de lana de borrego y granos andinos.',
+                description: 'Comunidades de altura recuperan el aprovechamiento sostenible del agave andino (penco) y el hilado tradicional con huso, fortaleciendo la soberanía alimentaria local.',
+                impact: 'Programa activo de reforestación con pencos nativos para proteger vertientes de agua.'
+            },
+            {
+                id: 'yunguilla',
+                name: 'Santa Isabel / Yunguilla',
+                subtitle: 'Valle Subtropical del Jubones',
+                families: '16 Familias Activas',
+                associations: '2 Redes de Productores Agroecológicos',
+                specialty: 'Café de altura bajo sombra, panela orgánica granulada y cacao fino de aroma.',
+                description: 'En el valle cálido de Yunguilla, pequeños finqueros cultivan café y caña de azúcar en sistemas agroforestales que conservan la biodiversidad del bosque nublado del Azuay.',
+                impact: 'Beneficio húmedo ecológico y tostado en origen con trazabilidad por lote.'
+            }
+        ];
+
+        // Renderizar Catálogo Interactivo
+        const catalogGrid = document.getElementById('catalog-grid');
+        function renderCatalog(filter = 'todos') {
+            catalogGrid.innerHTML = '';
+            const filtered = filter === 'todos' 
+                ? productsData 
+                : productsData.filter(item => item.category === filter);
+
+            filtered.forEach(item => {
+                const totalDirect = item.producerPct + item.materialPct;
+                const card = document.createElement('article');
+                card.className = 'group bg-paqha-cream rounded-3xl overflow-hidden border border-stone-200/90 shadow-sm card-hover flex flex-col justify-between cursor-pointer';
+                card.onclick = () => openModal(item);
+
+                card.innerHTML = `
+                    <div>
+                        <div class="relative aspect-[4/3] overflow-hidden bg-stone-200">
+                            <img 
+                                src="${item.image}" 
+                                data-alt-ext="${item.altExt || ''}"
+                                data-fallback="${item.fallback}"
+                                alt="${item.title} - ${item.canton}" 
+                                class="w-full h-full object-cover img-zoom"
+                            >
+                            <div class="absolute top-3.5 left-3.5">
+                                <span class="px-3 py-1 rounded-full bg-white/95 backdrop-blur-sm text-paqha-indigo text-xs font-bold shadow-sm">
+                                    ${item.canton}
+                                </span>
+                            </div>
+                            <div class="absolute bottom-3.5 right-3.5">
+                                <span class="px-3 py-1 rounded-full bg-paqha-emerald text-white text-xs font-bold shadow">
+                                    ${totalDirect}% Retorno Directo
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="p-6 space-y-2.5">
+                            <span class="text-[11px] font-bold uppercase tracking-widest text-paqha-terracotta">${item.categoryLabel}</span>
+                            <h3 class="font-serif text-xl font-bold text-paqha-indigo group-hover:text-paqha-terracotta transition-colors">
+                                ${item.title}
+                            </h3>
+                            <p class="text-xs font-medium text-stone-500 flex items-center gap-1.5">
+                                <i class="fa-solid fa-people-group text-stone-400"></i>
+                                ${item.collective}
+                            </p>
+                            <p class="text-sm text-stone-600 line-clamp-2 pt-1">
+                                ${item.story}
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-6 pt-3 border-t border-stone-200/70 flex items-center justify-between gap-2">
+                        <div>
+                            <span class="text-[10px] uppercase tracking-wider text-stone-400 block font-bold">Precio Justo</span>
+                            <span class="font-serif font-bold text-lg text-paqha-indigo">${item.price}</span>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 text-xs font-bold text-paqha-terracotta group-hover:translate-x-1 transition-transform text-right">
+                            <span>Ver Trazabilidad y Precio Justo</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </span>
+                    </div>
+                `;
+                catalogGrid.appendChild(card);
+            });
+
+            attachImageFallbacks(catalogGrid);
+        }
+
+        // Filtros de Categoría
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    b.classList.remove('bg-paqha-indigo', 'text-white', 'shadow-sm');
+                    b.classList.add('bg-paqha-sand', 'text-stone-700');
+                });
+                btn.classList.remove('bg-paqha-sand', 'text-stone-700');
+                btn.classList.add('bg-paqha-indigo', 'text-white', 'shadow-sm');
+                renderCatalog(btn.dataset.filter);
+            });
+        });
+
+        // Renderizar Ruta Cantonal Interactiva (7 Cantones)
+        const cantonButtonsContainer = document.getElementById('canton-buttons');
+        const cantonDetailCard = document.getElementById('canton-detail-card');
+
+        function renderCantons(activeId = 'gualaceo') {
+            cantonButtonsContainer.innerHTML = '';
+            cantonsData.forEach((canton, idx) => {
+                const isActive = canton.id === activeId;
+                const btn = document.createElement('button');
+                const spanClass = idx === cantonsData.length - 1 ? 'col-span-2 sm:col-span-1' : '';
+                btn.className = `${spanClass} p-4 rounded-2xl text-left transition-all border ${
+                    isActive 
+                    ? 'bg-paqha-terracotta border-paqha-gold text-white shadow-lg shadow-paqha-terracotta/30' 
+                    : 'bg-slate-800/70 border-slate-700 text-slate-300 hover:bg-slate-800 hover:border-slate-500'
+                }`;
+                btn.onclick = () => renderCantons(canton.id);
+                btn.innerHTML = `
+                    <div class="flex items-center justify-between gap-2">
+                        <span class="font-serif font-bold text-base sm:text-lg leading-tight">${canton.name}</span>
+                        <i class="fa-solid fa-location-dot text-xs shrink-0 ${isActive ? 'text-amber-200' : 'text-slate-500'}"></i>
+                    </div>
+                    <span class="text-xs block mt-1 ${isActive ? 'text-orange-100' : 'text-slate-400'}">${canton.families}</span>
+                `;
+                cantonButtonsContainer.appendChild(btn);
+
+                if (isActive) {
+                    cantonDetailCard.innerHTML = `
+                        <div class="space-y-5">
+                            <div class="relative h-48 sm:h-56 rounded-2xl overflow-hidden border border-slate-700 bg-slate-900">
+                                <img 
+                                    src="${canton.image}" 
+                                    data-alt-ext="${canton.altExt || ''}"
+                                    data-fallback="${canton.fallback}"
+                                    alt="Producción artesanal y comercio justo en ${canton.name}, Azuay"
+                                    class="w-full h-full object-cover"
+                                >
+                                <div class="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/20 to-transparent"></div>
+                                <div class="absolute bottom-3.5 left-4 right-4 flex flex-wrap items-end justify-between gap-2">
+                                    <div>
+                                        <span class="text-xs font-bold uppercase tracking-widest text-paqha-gold">${canton.subtitle}</span>
+                                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white leading-tight">Cantón ${canton.name}</h3>
+                                    </div>
+                                    <span class="px-3.5 py-1.5 rounded-full bg-paqha-emerald/90 text-white text-xs font-bold shadow">
+                                        <i class="fa-solid fa-users mr-1.5"></i> ${canton.families}
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div class="p-3.5 rounded-2xl bg-slate-900/60 border border-slate-700/70">
+                                    <h4 class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Asociaciones y Talleres</h4>
+                                    <p class="text-white font-medium text-xs sm:text-sm">${canton.associations}</p>
+                                </div>
+                                <div class="p-3.5 rounded-2xl bg-slate-900/60 border border-slate-700/70">
+                                    <h4 class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Especialidad Patrimonial</h4>
+                                    <p class="text-amber-200 font-medium text-xs sm:text-sm">${canton.specialty}</p>
+                                </div>
+                            </div>
+
+                            <div>
+                                <h4 class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1">Historia y Saberes del Territorio</h4>
+                                <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                                    ${canton.description}
+                                </p>
+                            </div>
+
+                            <div class="p-4 rounded-2xl bg-slate-900/90 border border-slate-700 flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-emerald-400 mt-1"></i>
+                                <div>
+                                    <span class="text-xs font-bold uppercase tracking-wider text-slate-400 block">Impacto Verificado PAQHA</span>
+                                    <p class="text-sm text-white mt-0.5">${canton.impact}</p>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                    attachImageFallbacks(cantonDetailCard);
+                }
+            });
+        }
+
+        // Control del Modal de Auditoría de Precio Justo
+        const modal = document.getElementById('traceability-modal');
+        let currentSelectedProduct = null;
+
+        function openModal(product) {
+            currentSelectedProduct = product;
+            const modalImg = document.getElementById('modal-img');
+            modalImg.dataset.triedAltExt = '';
+            modalImg.src = product.image;
+            modalImg.onerror = function() {
+                if (product.altExt && !this.dataset.triedAltExt) {
+                    this.dataset.triedAltExt = 'true';
+                    this.src = product.altExt;
+                } else {
+                    this.onerror = null;
+                    this.src = product.fallback;
+                }
+            };
+
+            document.getElementById('modal-canton').textContent = product.canton;
+            document.getElementById('modal-title').textContent = product.title;
+            document.getElementById('modal-collective').textContent = product.collective;
+            document.getElementById('modal-price').textContent = product.price;
+            document.getElementById('modal-story').textContent = product.story;
+
+            document.getElementById('bar-producer').style.width = product.producerPct + '%';
+            document.getElementById('bar-material').style.width = product.materialPct + '%';
+            document.getElementById('bar-community').style.width = product.communityPct + '%';
+            document.getElementById('bar-ops').style.width = product.opsPct + '%';
+
+            document.getElementById('pct-producer').textContent = product.producerPct + '%';
+            document.getElementById('pct-material').textContent = product.materialPct + '%';
+            document.getElementById('pct-community').textContent = product.communityPct + '%';
+            document.getElementById('pct-ops').textContent = product.opsPct + '%';
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        document.getElementById('close-modal-btn').addEventListener('click', closeModal);
+        document.getElementById('close-modal-secondary').addEventListener('click', closeModal);
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeModal();
+        });
+
+        // Conectar botón del modal con el formulario B2B
+        document.getElementById('modal-quote-btn').addEventListener('click', () => {
+            if (currentSelectedProduct) {
+                const productSelect = document.getElementById('producto-select');
+                if (productSelect) {
+                    productSelect.value = currentSelectedProduct.selectValue;
+                }
+                const msgBox = document.getElementById('mensaje');
+                msgBox.value = `Hola equipo PAQHA, solicito cotización mayorista y ficha de trazabilidad para "${currentSelectedProduct.title}" (${currentSelectedProduct.collective} - ${currentSelectedProduct.canton}).`;
+            }
+            closeModal();
+            document.getElementById('contacto').scrollIntoView({ behavior: 'smooth' });
+        });
+
+        // Menú Móvil
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Formulario de Contacto B2B
+        const contactForm = document.getElementById('contact-form');
+        const formFeedback = document.getElementById('form-feedback');
+        const formFeedbackText = document.getElementById('form-feedback-text');
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const nombre = document.getElementById('nombre').value.trim();
+            const perfil = document.getElementById('perfil').value;
+            const producto = document.getElementById('producto-select').value;
+
+            formFeedbackText.textContent = `Gracias ${nombre}. Registramos tu solicitud en la modalidad "${perfil}" para "${producto}". Nuestro equipo en Cuenca te enviará el catálogo B2B con auditoría de precios en menos de 24 horas.`;
+            formFeedback.classList.remove('hidden');
+            contactForm.reset();
+        });
+
+        // Inicializar componentes y respaldos de imagen
+        window.addEventListener('DOMContentLoaded', () => {
+            attachImageFallbacks(document);
+            renderCatalog('todos');
+            renderCantons('gualaceo');
+        });
+    </script>
+</body>
+</html>
